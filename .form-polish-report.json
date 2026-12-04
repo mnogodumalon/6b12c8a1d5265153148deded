@@ -1,0 +1,22 @@
+{
+  "entities": {
+    "Zeltgruppen": {
+      "placeholders_set": 2,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten ohne Zahlen- oder Datumsfelder, daher keine Formeln oder Standardwerte."
+    },
+    "Anmeldungen": {
+      "placeholders_set": 10,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Kontaktdaten ohne numerische Felder, daher keine Formeln und keine sinnvollen Vorbelegungen."
+    },
+    "Kinder": {
+      "placeholders_set": 7,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Stammdaten der Kinder ohne numerische Kette, daher keine Formeln und keine sinnvollen Standardwerte."
+    }
+  }
+}
